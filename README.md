@@ -1,12 +1,10 @@
 # 登录失效还是网络问题？从 GitHub 新更新聊聊订阅与设备配置
 
-> 更新日期：2026 年 12 月 16 日
-
 明明网络正常，工具却提示重新登录；换了设备，网页能打开，客户端却没有节点。
 
 这些情况看起来都像“连不上”，实际原因可能完全不同。
 
-今天，GitHub 宣布：从 GitHub CLI 2.108 开始，通过浏览器 OAuth 设备流程进行的新登录默认申请短期访问令牌，由 CLI 在需要时自动刷新；已有凭证不会自动切换。
+GitHub 宣布：从 GitHub CLI 2.108 开始，通过浏览器 OAuth 设备流程进行的新登录默认申请短期访问令牌，由 CLI 在需要时自动刷新；已有凭证不会自动切换。
 
 来源：[GitHub CLI 官方更新说明](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/)
 
@@ -69,12 +67,10 @@
 
 需要查看当前套餐或注册账户：
 
-**[Connectigo · 套餐与注册入口](https://vpn001.connectigo.net/#/register?code=vqOU3uxP)**
+**[Connectigo · 套餐与注册入口](https://vpn004.connectigo.net/#/register?code=vqOU3uxP)**
 
 将介绍、入口和教程分别保存，需要时就能直接找到对应内容。
 
 ---
 
 **遇到连接问题，先分清是哪一步出了错，再处理那一步。**
-
-*本文包含 Connectigo 邀请链接，注册或购买可能为发布者带来奖励。GitHub CLI 的令牌机制与 Connectigo 的订阅机制属于不同服务，本文不表示二者存在合作或相同实现。*
